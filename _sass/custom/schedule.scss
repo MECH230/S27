@@ -96,6 +96,15 @@
       background-color: #2c84fa;
     }
 
+    &.half-left {
+      width: 50%;
+    }
+
+    &.half-right {
+      left: 50%;
+      width: 50%;
+    }
+
     &.exercise-session {
       background-color: #11b584;
     }
