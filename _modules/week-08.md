@@ -5,7 +5,6 @@ contents:
     items:
       - type: lecture
         topics:
-          - Linear momentum and angular momentum problems
           - Collisions
       - type: problem_set
         title: Set 13 - Collisions
@@ -17,10 +16,6 @@ contents:
       - type: exercise
         topics:
           - Examples
-      - type: problem_set
-        title: Extra problem
-        description: Extra problem
-        link: "https://thh00.github.io/08-2024-dynamics/HW/HW05.pdf"
 
   - date: 2027-03-04
     items:

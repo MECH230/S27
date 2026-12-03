@@ -5,9 +5,8 @@ contents:
     items:
       - type: lecture
         topics:
-          - Definitions of power, work and kinetic energy
-          - Deriving the work-energy theorem
-          - Conservation of energy
+          - Power, work & energy
+          - Work-energy theorem & Energy conservation
           - Gravitation force model
       - type: problem_set
         title: Set 11 - Power, Work and Energy

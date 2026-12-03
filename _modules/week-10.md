@@ -12,7 +12,6 @@ contents:
       - type: lecture
         topics:
         - Kinematics of Rigid Bodies
-        - Velocity and Acceleration Analysis of Two Material Points on a Rigid Body
         - Instantaneous Center of Rotation 
       - type: problem_set
         title: Set 15 - Kinematics of Rigid Bodies

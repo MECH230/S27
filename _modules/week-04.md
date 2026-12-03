@@ -28,8 +28,5 @@ contents:
         title: Set 08 - Relative motion & Corotational Bases
         description: Relative motion between translating rigid bodies
         link: "/S27/assets/problem_sets/set08_relative_motion_corotational_basis.pdf"
-      - type: problem_set
-        title: Extra problems
-        link: "https://drive.google.com/file/d/1WaipiMmWddWer_DrAZcLhzDUnNOMbbq6/view?usp=sharing"
 
 ---
