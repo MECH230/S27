@@ -6,8 +6,7 @@ contents:
       - type: lecture
         topics:
           - Overview of syllabus and website
-          - Dynamics - an overview
-          - Vector calculus - a summary
+          - Review of vector calculus & free body diagrams
       - type: problem_set
         title: Set 00 - Free Body Diagrams
         description: Free Body Diagrams

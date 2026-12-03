@@ -78,9 +78,12 @@ summary {
     white-space: nowrap;
   }
 
-  &:not(.homework-table) th:nth-child(3),
-  &:not(.homework-table) th:nth-child(4) {
+  &:not(.homework-table) th:nth-child(3) {
     min-width: 180px;
+  }
+
+  &:not(.homework-table) th:nth-child(4) {
+    min-width: 280px;
   }
 
   th:nth-child(5) {
