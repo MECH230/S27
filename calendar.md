@@ -64,4 +64,4 @@ description: Listing of course modules and topics.
 </div>
 </div>
 
-<script src="{{ '/assets/js/calendar.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/calendar.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
