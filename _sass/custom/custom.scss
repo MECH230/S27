@@ -78,8 +78,13 @@ summary {
     white-space: nowrap;
   }
 
-  th:nth-child(3), th:nth-child(4) {
+  &:not(.homework-table) th:nth-child(3),
+  &:not(.homework-table) th:nth-child(4) {
     min-width: 180px;
+  }
+
+  &.homework-table th:nth-child(2) {
+    min-width: 260px;
   }
 
   tr.week-start td {
