@@ -19,26 +19,10 @@ timeline:
 schedule:
   - name: Monday
     events:
-      - name: Sec. 1 Lecture
-        start: 9:00 AM
-        end: 9:50 AM
-        class: lecture
-      - name: Sec. 5 Lecture
-        start: 10:00 AM
-        end: 10:50 AM
-        class: lecture
-      - name: Sec. 3 Lecture
-        start: 11:00 AM
-        end: 11:50 AM
-        class: lecture
-      - name: Sec. 3 Exercise
-        start: 12:00 PM
-        end: 12:50 PM
-        class: exercise-session half-left
       - name: Sec. 6 Lecture
         start: 12:30 PM
         end: 1:45 PM
-        class: lecture half-right
+        class: lecture
       - name: Sec. 6 Exercise
         start: 2:00 PM
         end: 2:50 PM
@@ -60,26 +44,10 @@ schedule:
         location: Wafic Itani
   - name: Wednesday
     events:
-      - name: Sec. 1 Lecture
-        start: 9:00 AM
-        end: 9:50 AM
-        class: lecture
-      - name: Sec. 5 Lecture
-        start: 10:00 AM
-        end: 10:50 AM
-        class: lecture
-      - name: Sec. 3 Lecture
-        start: 11:00 AM
-        end: 11:50 AM
-        class: lecture
-      - name: Sec. 5 Exercise
-        start: 12:00 PM
-        end: 12:50 PM
-        class: exercise-session half-left
       - name: Sec. 6 Lecture
         start: 12:30 PM
         end: 1:45 PM
-        class: lecture half-right
+        class: lecture
   - name: Thursday
     events:
       - name: Sec. 4 Lecture
@@ -97,20 +65,4 @@ schedule:
         location: Karim Braidi
   - name: Friday
     events:
-      - name: Sec. 1 Lecture
-        start: 9:00 AM
-        end: 9:50 AM
-        class: lecture
-      - name: Sec. 5 Lecture
-        start: 10:00 AM
-        end: 10:50 AM
-        class: lecture
-      - name: Sec. 3 Lecture
-        start: 11:00 AM
-        end: 11:50 AM
-        class: lecture
-      - name: Sec. 1 Exercise
-        start: 12:00 PM
-        end: 12:50 PM
-        class: exercise-session
 ---
