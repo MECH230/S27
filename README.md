@@ -32,24 +32,24 @@ All the homework is posted on and submitted through [Gradescope](https://www.gra
 
 | Set | Topic | Solution |
 | -- | -- | -- |
-| Set 00 | [Free Body Diagrams](assets/problem_sets/set00_FBDs.pdf) | [Solution](assets/problem_sets/set00_FBDs_solutions.pdf) |
-| Set 01 | [Vectors](assets/problem_sets/set01_vectors.pdf) | [Solution](assets/problem_sets/set01_vectors_solutions.pdf) |
-| Set 02 | [Units](assets/problem_sets/set02_units.pdf) | [Solution](assets/problem_sets/set02_units_solutions.pdf) |
-| Set 03 | [Rectilinear Motion](assets/problem_sets/set03_rectilinear_motion.pdf) | [Solution](assets/problem_sets/set03_rectilinear_motion_solutions.pdf) |
-| Set 04 | [Balance of Linear Momentum for a Particle](assets/problem_sets/set04_BoLM.pdf) | [Solution](assets/problem_sets/set04_BoLM_solutions.pdf) |
-| Set 05 | [Cylindrical Polar Coordinates](assets/problem_sets/set05_cylinderical_polar_coordinates.pdf) | [Solution](assets/problem_sets/set05_cylinderical_polar_coordinates_solutions.pdf) |
-| Set 06 | [Constrained Motion](assets/problem_sets/set06_contrained_motion.pdf) | [Solution](assets/problem_sets/set06_contrained_motion_solutions.pdf) |
-| Set 07 | [The Serret-Frenet Basis](assets/problem_sets/set07_serret_frenet.pdf) | [Solution](assets/problem_sets/set07_serret_frenet_solutions.pdf) |
-| Set 08 | [Relative Motion & Corotational Bases](assets/problem_sets/set08_relative_motion_corotational_basis.pdf) | [Solution](assets/problem_sets/set08_relative_motion_corotational_basis_solutions.pdf) |
-| Set 09 | [Spring Force](assets/problem_sets/set09_spring_force.pdf) | [Solution](assets/problem_sets/set09_spring_force_solutions.pdf) |
-| Set 10 | [Friction Force](assets/problem_sets/set10_friction_force.pdf) | [Solution](assets/problem_sets/set10_friction_force_solutions.pdf) |
-| Set 11 | [Power, Work and Energy](assets/problem_sets/set11_energy.pdf) | [Solution](assets/problem_sets/set11_energy_solutions.pdf) |
-| Set 12 | [Impulse and Momentum](assets/problem_sets/set12_impulse_and_momentum.pdf) | [Solution](assets/problem_sets/set12_impulse_and_momentum_solutions.pdf) |
-| Set 13 | [Collisions](assets/problem_sets/set13_collisions.pdf) | [Solution](assets/problem_sets/set13_collisions_solutions.pdf) |
-| Set 14 | [System of Particles](assets/problem_sets/set14_systems_of_particles.pdf) | [Solution](assets/problem_sets/set14_systems_of_particles_solutions.pdf) |
-| Set 15 | [Rigid Body Kinematics](assets/problem_sets/set15_rigid_body_kinematics.pdf) | [Solution](assets/problem_sets/set15_rigid_body_kinematics_solutions.pdf) |
-| Set 16 | [IC and Particle in Noninertial Frame](assets/problem_sets/set16_IC_and_noninertial_frame.pdf) | [Solution](assets/problem_sets/set16_IC_and_noninertial_frame_solutions.pdf) |
-| Set 17 | [Rolling and Sliding](assets/problem_sets/set17_rolling_and_sliding.pdf) | [Solution](assets/problem_sets/set17_rolling_and_sliding_solutions.pdf) |
+| Set 00 | [Free Body Diagrams](assets/problem_sets/set00_FBDs.pdf) |  |
+| Set 01 | [Vectors](assets/problem_sets/set01_vectors.pdf) |  |
+| Set 02 | [Units](assets/problem_sets/set02_units.pdf) |  |
+| Set 03 | [Rectilinear Motion](assets/problem_sets/set03_rectilinear_motion.pdf) |  |
+| Set 04 | [Balance of Linear Momentum for a Particle](assets/problem_sets/set04_BoLM.pdf) |  |
+| Set 05 | [Cylindrical Polar Coordinates](assets/problem_sets/set05_cylinderical_polar_coordinates.pdf) |  |
+| Set 06 | [Constrained Motion](assets/problem_sets/set06_contrained_motion.pdf) |  |
+| Set 07 | [The Serret-Frenet Basis](assets/problem_sets/set07_serret_frenet.pdf) |  |
+| Set 08 | [Relative Motion & Corotational Bases](assets/problem_sets/set08_relative_motion_corotational_basis.pdf) |  |
+| Set 09 | [Spring Force](assets/problem_sets/set09_spring_force.pdf) |  |
+| Set 10 | [Friction Force](assets/problem_sets/set10_friction_force.pdf) |  |
+| Set 11 | [Power, Work and Energy](assets/problem_sets/set11_energy.pdf) |  |
+| Set 12 | [Impulse and Momentum](assets/problem_sets/set12_impulse_and_momentum.pdf) |  |
+| Set 13 | [Collisions](assets/problem_sets/set13_collisions.pdf) |  |
+| Set 14 | [System of Particles](assets/problem_sets/set14_systems_of_particles.pdf) |  |
+| Set 15 | [Rigid Body Kinematics](assets/problem_sets/set15_rigid_body_kinematics.pdf) |  |
+| Set 16 | [IC and Particle in Noninertial Frame](assets/problem_sets/set16_IC_and_noninertial_frame.pdf) |  |
+| Set 17 | [Rolling and Sliding](assets/problem_sets/set17_rolling_and_sliding.pdf) |  |
 | Set 18 | [Angular Momentum of a Rigid Body](assets/problem_sets/set18_angular_momentum_of_RB.pdf) | |
 | Set 19 | [Rigid Body Translation](assets/problem_sets/set19_RB_translation.pdf) | |
 | Set 20 | [Fixed Point Rotation](assets/problem_sets/set20_fixed_point_rotation.pdf) | |

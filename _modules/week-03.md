@@ -11,7 +11,6 @@ contents:
         title: Set 05 - Cylindrical Polar Coordinates
         description: Cylindrical Polar Coordinates
         link: "/S27/assets/problem_sets/set05_cylinderical_polar_coordinates.pdf"
-        solution_link: "/S27/assets/problem_sets/set05_cylinderical_polar_coordinates_solutions.pdf"
 
   - date: 2027-01-28
     items:

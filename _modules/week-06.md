@@ -9,7 +9,6 @@ contents:
       - type: problem_set
         title: Set 10 - Friction
         link: "/S27/assets/problem_sets/set10_friction_force.pdf"
-        solution_link: "/S27/assets/problem_sets/set10_friction_force_solutions.pdf"
 
   - date: 2027-02-16
     items:

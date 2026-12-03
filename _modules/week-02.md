@@ -11,7 +11,6 @@ contents:
         title: Set 03 - Rectlinear Motion
         description: Rectilinear Motion
         link: "/S27/assets/problem_sets/set03_rectilinear_motion.pdf"
-        solution_link: "/S27/assets/problem_sets/set03_rectilinear_motion_solutions.pdf"
 
   - date: 2027-01-21
     items:
@@ -24,7 +23,6 @@ contents:
         title: Set 04 - BoLM
         description: Vector Calculus
         link: "/S27/assets/problem_sets/set04_BoLM.pdf"
-        solution_link: "/S27/assets/problem_sets/set04_BoLM_solutions.pdf"
 
   - date: 2027-01-21
     items:

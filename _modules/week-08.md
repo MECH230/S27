@@ -11,7 +11,6 @@ contents:
         title: Set 13 - Collisions
         description: Collisions
         link: "/S27/assets/problem_sets/set13_collisions.pdf"
-        solution_link: "/S27/assets/problem_sets/set13_collisions_solutions.pdf"
 
   - date: 2027-03-02
     items:

@@ -18,12 +18,10 @@ contents:
         title: Set 15 - Kinematics of Rigid Bodies
         description: Kinematics of Rigid Bodies
         link: "/S27/assets/problem_sets/set15_rigid_body_kinematics.pdf"
-        solution_link: "/S27/assets/problem_sets/set15_rigid_body_kinematics_solutions.pdf"
       - type: problem_set
         title: Set 16 - IC and Motion wrt RB
         description: IC and Motion wrt RB
         link: "/S27/assets/problem_sets/set16_IC_and_noninertial_frame.pdf"
-        solution_link: "/S27/assets/problem_sets/set16_IC_and_noninertial_frame_solutions.pdf"
 
   - date: 2027-03-18
     items:

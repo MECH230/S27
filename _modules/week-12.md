@@ -22,6 +22,5 @@ contents:
         title: Set 17 - Rolling and Sliding
         description: Rolling and Sliding
         link: "/S27/assets/problem_sets/set17_rolling_and_sliding.pdf"
-        solution_link: "/S27/assets/problem_sets/set17_rolling_and_sliding_solutions.pdf"
 
 ---

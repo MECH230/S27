@@ -10,7 +10,6 @@ contents:
         title: Set 14 - System of particles
         description: System of particles
         link: "/S27/assets/problem_sets/set14_systems_of_particles.pdf"
-        solution_link: "/S27/assets/problem_sets/set14_systems_of_particles_solutions.pdf"
 
   - date: 2027-03-09
     items:
@@ -21,7 +20,6 @@ contents:
       #   title: Discussion 08 Extra Problems
       #   description: Discussion 08 Extra Problems
       #   link: "https://drive.google.com/file/d/1TjLyPmIOZe3-FzZSBUetrTKB9M6v-OFV/view?usp=sharing"
-      #   solution_link: "https://drive.google.com/file/d/1UG7nz-ozu5CzIKJ_66lqHOe3ksRsywHU/view?usp=sharing"
 
   - date: 2027-03-11
     items:
