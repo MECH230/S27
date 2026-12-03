@@ -28,36 +28,6 @@ Sign in with your AUB email to see your grades [here](https://mech230.github.io/
 # Gradescope
 All the homework is posted on and submitted through [Gradescope](https://www.gradescope.com/courses/1350939).
 
-# Recommended Problem Sets
-
-| Set | Topic | Solution |
-| -- | -- | -- |
-| Set 00 | [Free Body Diagrams](assets/problem_sets/set00_FBDs.pdf) |  |
-| Set 01 | [Vectors](assets/problem_sets/set01_vectors.pdf) |  |
-| Set 02 | [Units](assets/problem_sets/set02_units.pdf) |  |
-| Set 03 | [Rectilinear Motion](assets/problem_sets/set03_rectilinear_motion.pdf) |  |
-| Set 04 | [Balance of Linear Momentum for a Particle](assets/problem_sets/set04_BoLM.pdf) |  |
-| Set 05 | [Cylindrical Polar Coordinates](assets/problem_sets/set05_cylinderical_polar_coordinates.pdf) |  |
-| Set 06 | [Constrained Motion](assets/problem_sets/set06_contrained_motion.pdf) |  |
-| Set 07 | [The Serret-Frenet Basis](assets/problem_sets/set07_serret_frenet.pdf) |  |
-| Set 08 | [Relative Motion & Corotational Bases](assets/problem_sets/set08_relative_motion_corotational_basis.pdf) |  |
-| Set 09 | [Spring Force](assets/problem_sets/set09_spring_force.pdf) |  |
-| Set 10 | [Friction Force](assets/problem_sets/set10_friction_force.pdf) |  |
-| Set 11 | [Power, Work and Energy](assets/problem_sets/set11_energy.pdf) |  |
-| Set 12 | [Impulse and Momentum](assets/problem_sets/set12_impulse_and_momentum.pdf) |  |
-| Set 13 | [Collisions](assets/problem_sets/set13_collisions.pdf) |  |
-| Set 14 | [System of Particles](assets/problem_sets/set14_systems_of_particles.pdf) |  |
-| Set 15 | [Rigid Body Kinematics](assets/problem_sets/set15_rigid_body_kinematics.pdf) |  |
-| Set 16 | [IC and Particle in Noninertial Frame](assets/problem_sets/set16_IC_and_noninertial_frame.pdf) |  |
-| Set 17 | [Rolling and Sliding](assets/problem_sets/set17_rolling_and_sliding.pdf) |  |
-| Set 18 | [Angular Momentum of a Rigid Body](assets/problem_sets/set18_angular_momentum_of_RB.pdf) | |
-| Set 19 | [Rigid Body Translation](assets/problem_sets/set19_RB_translation.pdf) | |
-| Set 20 | [Fixed Point Rotation](assets/problem_sets/set20_fixed_point_rotation.pdf) | |
-| Set 21 | [General Plane Motion](assets/problem_sets/set21_general_plane_motion.pdf) | |
-| Set 22 | [Impulse and Momentum for Rigid Bodies](assets/problem_sets/set22_RB_impulse_momentum.pdf) | |
-| Set 23 | [Work-Energy Theorem for Rigid Bodies](assets/problem_sets/set23_RB_work_energy_theorem.pdf) | |
-| Set 24 | [Lagrangian Mechanics](assets/problem_sets/set24_lagrangian_mechanics.pdf) | |
-
 # Exam Schedule
 
 | Exam | Sections | Date | Location |
