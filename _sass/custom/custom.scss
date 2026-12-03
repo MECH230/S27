@@ -62,13 +62,24 @@ summary {
     margin-top: 2px;
   }
 
+  th:nth-child(1), .cal-week {
+    min-width: 0;
+    width: 3.5em;
+  }
+
   .cal-week {
     font-weight: 700;
     white-space: nowrap;
   }
 
-  .cal-date {
+  th:nth-child(2), .cal-date {
+    min-width: 0;
+    width: 7em;
     white-space: nowrap;
+  }
+
+  th:nth-child(3), th:nth-child(4) {
+    min-width: 180px;
   }
 
   tr.week-start td {
