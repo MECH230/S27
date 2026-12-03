@@ -1,40 +1,34 @@
 ---
 title: Week 13
 contents:
-  - date: 2025-11-24
+  - date: 2027-04-06
     items:
       - type: lecture
         topics:
-          - Impulse Momentum for RB
-      - type: demo
-        title: Angular momentum conservation on Hoberman Sphere - Dr. Boyd F. Edwards
-        link: "https://www.youtube.com/watch?v=64t-dVtDwkQ"
-      - type: demo
-        title: Ice skater conservation of angular momentum
-        link: "https://www.youtube.com/shorts/VmeM0BNnGR0"
+          - Moments of Inertia
+          - Parallel axis theorem
       - type: problem_set
-        title: Set 22 - Impulse Momentum for RB
-        description: Impulse Momentum for RB
-        link: "/F26/assets/problem_sets/set22_RB_impulse_momentum.pdf"
-      - type: problem_set
-        title: Set 22extra - Impulse Momentum for RB
-        description: Impulse Momentum for RB
-        link: "https://drive.google.com/file/d/1UMFwZyc7cdE6GUVjGfrbkYWeHB6t2tUo/view?usp=sharing"
+        title: Set 18 - Moments of Inertia
+        description: Moments of Inertia
+        link: "/S27/assets/problem_sets/set18_angular_momentum_of_RB.pdf"
+      - type: reading
+        title: Moments of inertia of common shapes
+        link: "https://drive.google.com/file/d/1DxU3drUxiPzQgW9u-QsdPsVf8NP3gh6U/view?usp=sharing"
 
-  - date: 2025-11-24
+  - date: 2027-04-06
     items:
       - type: exercise
         topics:
           - TBD
 
-  - date: 2025-11-26
+  - date: 2027-04-08
     items:
       - type: lecture
         topics:
-        - Work-Energy Theorem for RB
+        - Rigid Bodies in Translation
       - type: problem_set
-        title: Set 23 - Work-Energy Theorem for RB
-        description: Work-Energy Theorem for RB
-        link: "/F26/assets/problem_sets/set23_RB_work_energy_theorem.pdf"
+        title: Set 19 - RB Translation
+        description: RB Translation
+        link: "/S27/assets/problem_sets/set19_RB_translation.pdf"
 
 ---

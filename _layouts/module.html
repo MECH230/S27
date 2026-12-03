@@ -50,6 +50,14 @@
                 {% endif %}
               {% when 'exam' %}
                 <span class="label label-red">EXAM</span>
+                {% if item.title %}
+                  &nbsp;{{ item.title }}
+                {% endif %}
+              {% when 'holiday' %}
+                <span class="label">HOLIDAY</span>
+                {% if item.title %}
+                  &nbsp;{{ item.title }}
+                {% endif %}
               {% when 'quiz' %}
                 <span class="label label-red">QUIZ</span>
                 {% if item.title %}

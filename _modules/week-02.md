@@ -1,7 +1,19 @@
 ---
 title: Week 02
 contents:
-  - date: 2026-09-08
+  - date: 2027-01-19
+    items:
+      - type: lecture
+        topics:
+          - Velocity, position, acceleration and arc-length
+          - Rectilinear Motion
+      - type: problem_set
+        title: Set 03 - Rectlinear Motion
+        description: Rectilinear Motion
+        link: "/S27/assets/problem_sets/set03_rectilinear_motion.pdf"
+        solution_link: "/S27/assets/problem_sets/set03_rectilinear_motion_solutions.pdf"
+
+  - date: 2027-01-21
     items:
       - type: lecture
         topics:
@@ -11,24 +23,13 @@ contents:
       - type: problem_set
         title: Set 04 - BoLM
         description: Vector Calculus
-        link: "/F26/assets/problem_sets/set04_BoLM.pdf"
-        solution_link: "/F26/assets/problem_sets/set04_BoLM_solutions.pdf"
+        link: "/S27/assets/problem_sets/set04_BoLM.pdf"
+        solution_link: "/S27/assets/problem_sets/set04_BoLM_solutions.pdf"
 
-  - date: 2026-09-08
+  - date: 2027-01-21
     items:
       - type: exercise
         topics:
           - Set04 Problems
 
-  - date: 2026-08-10
-    items:
-      - type: lecture
-        topics:
-          - Polar coordinates
-          - Cylindrical polar coordinates
-      - type: problem_set
-        title: Set 05 - Cylindrical Polar Coordinates
-        description: Cylindrical Polar Coordinates
-        link: "/F26/assets/problem_sets/set05_cylinderical_polar_coordinates.pdf"
-        solution_link: "/F26/assets/problem_sets/set05_cylinderical_polar_coordinates_solutions.pdf"
 ---

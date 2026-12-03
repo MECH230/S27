@@ -1,37 +1,31 @@
 ---
 title: Week 06
 contents:
-  - date: 2026-10-06
+  - date: 2027-02-16
     items:
       - type: lecture
         topics:
-          - Definitions of power, work and kinetic energy
-          - Deriving the work-energy theorem
-          - Conservation of energy
-          - Gravitation force model
+          - Friction
       - type: problem_set
-        title: Set 11 - Power, Work and Energy
-        description: Power, Work and Energy
-        link: "/F26/assets/problem_sets/set11_energy.pdf"
-        solution_link: "/F26/assets/problem_sets/set11_energy_solutions.pdf"
+        title: Set 10 - Friction
+        link: "/S27/assets/problem_sets/set10_friction_force.pdf"
+        solution_link: "/S27/assets/problem_sets/set10_friction_force_solutions.pdf"
 
-  - date: 2025-10-06
+  - date: 2027-02-16
     items:
       - type: exercise
         topics:
-          - Problems from set 11
-  
-  - date: 2025-10-08
+          - tbd
+
+  - date: 2027-02-18
     items:
       - type: lecture
         topics:
-          - Linear impulse and linear momentum
-          - Angular impulse and angular momentum
-      - type: problem_set
-        title: Set 12 - Momenta and Impulses for a Particle
-        description: Momenta and Impulses for a Particle
-        link: "/F26/assets/problem_sets/set12_impulse_and_momentum.pdf"
-        solution_link: "/F26/assets/problem_sets/set12_impulse_and_momentum_solutions.pdf"
+          - Friction, cont.
 
-      
+  - date: 2027-02-20
+    items:
+      - type: exam
+        title: "Exam 1, 8:00-9:30 AM"
+
 ---

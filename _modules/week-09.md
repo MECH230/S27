@@ -1,34 +1,31 @@
 ---
 title: Week 09
 contents:
-  - date: 2026-10-27
+  - date: 2027-03-09
     items:
       - type: lecture
         topics:
-        - Kinematics of Rigid Bodies
-        - Velocity and Acceleration Analysis of Two Material Points on a Rigid Body
-        - Instantaneous Center of Rotation 
+          - System of particles
       - type: problem_set
-        title: Set 15 - Kinematics of Rigid Bodies
-        description: Kinematics of Rigid Bodies
-        link: "/F26/assets/problem_sets/set15_rigid_body_kinematics.pdf"
-        solution_link: "/F26/assets/problem_sets/set15_rigid_body_kinematics_solutions.pdf"
-      - type: problem_set
-        title: Set 16 - IC and Motion wrt RB
-        description: IC and Motion wrt RB
-        link: "/F26/assets/problem_sets/set16_IC_and_noninertial_frame.pdf"
-        solution_link: "/F26/assets/problem_sets/set16_IC_and_noninertial_frame_solutions.pdf"
+        title: Set 14 - System of particles
+        description: System of particles
+        link: "/S27/assets/problem_sets/set14_systems_of_particles.pdf"
+        solution_link: "/S27/assets/problem_sets/set14_systems_of_particles_solutions.pdf"
 
-  - date: 2025-10-27
+  - date: 2027-03-09
     items:
       - type: exercise
-
-  - date: 2025-10-29
-    items:
-      - type: lecture
         topics:
-        - No Class 
-        - Fall Break
-      
+          - Rigid body dynamics
+      # - type: problem_set
+      #   title: Discussion 08 Extra Problems
+      #   description: Discussion 08 Extra Problems
+      #   link: "https://drive.google.com/file/d/1TjLyPmIOZe3-FzZSBUetrTKB9M6v-OFV/view?usp=sharing"
+      #   solution_link: "https://drive.google.com/file/d/1UG7nz-ozu5CzIKJ_66lqHOe3ksRsywHU/view?usp=sharing"
+
+  - date: 2027-03-11
+    items:
+      - type: holiday
+        title: "Eid al-Fitr (tentative date). No classes."
 
 ---

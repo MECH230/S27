@@ -1,34 +1,36 @@
 ---
 title: Week 07
 contents:
-  - date: 2025-10-13
+  - date: 2027-02-23
     items:
       - type: lecture
         topics:
-          - Linear momentum and angular momentum problems
-          - Collisions
+          - Definitions of power, work and kinetic energy
+          - Deriving the work-energy theorem
+          - Conservation of energy
+          - Gravitation force model
       - type: problem_set
-        title: Set 13 - Collisions
-        description: Collisions
-        link: "/F26/assets/problem_sets/set13_collisions.pdf"
-        solution_link: "/F26/assets/problem_sets/set13_collisions_solutions.pdf"
+        title: Set 11 - Power, Work and Energy
+        description: Power, Work and Energy
+        link: "/S27/assets/problem_sets/set11_energy.pdf"
+        solution_link: "/S27/assets/problem_sets/set11_energy_solutions.pdf"
 
-  - date: 2025-10-13
+  - date: 2027-02-23
     items:
       - type: exercise
         topics:
-          - Examples
-      - type: problem_set
-        title: Extra problem
-        description: Extra problem
-        link: "https://thh00.github.io/08-2024-dynamics/HW/HW05.pdf"
+          - Problems from set 11
 
-  - date: 2025-10-15
+  - date: 2027-02-25
     items:
       - type: lecture
         topics:
-          - Collisions, cont.
-      
+          - Linear impulse and linear momentum
+          - Angular impulse and angular momentum
+      - type: problem_set
+        title: Set 12 - Momenta and Impulses for a Particle
+        description: Momenta and Impulses for a Particle
+        link: "/S27/assets/problem_sets/set12_impulse_and_momentum.pdf"
+        solution_link: "/S27/assets/problem_sets/set12_impulse_and_momentum_solutions.pdf"
+
 ---
-      
-      

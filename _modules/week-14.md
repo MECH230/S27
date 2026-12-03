@@ -1,25 +1,30 @@
 ---
 title: Week 14
 contents:
-  - date: 2026-12-01
+  - date: 2027-04-13
     items:
       - type: lecture
         topics:
-        - Lagrangian Mechanics
+        - Fixed point rotation
       - type: problem_set
-        title: Set 24 - Lagrangian Mechanics
-        description: Lagrangian Mechanics
-        link: "/F26/assets/problem_sets/set24_lagrangian_mechanics.pdf"
+        title: Set 20 - Fixed Point Rotation
+        description: Fixed Point Rotation
+        link: "/S27/assets/problem_sets/set20_fixed_point_rotation.pdf"
 
-  - date: 2026-12-01
+  - date: 2027-04-13
     items:
       - type: exercise
         topics:
-          - Lagrangian Mechanics
+        - TBD
 
-  - date: 2026-12-03
+  - date: 2027-04-15
     items:
       - type: lecture
         topics:
-          - Lagrangian Mechanics
+        - General Plane Motion
+      - type: problem_set
+        title: Set 21 - General Plane Motion
+        description: General Plane Motion
+        link: "/S27/assets/problem_sets/set21_general_plane_motion.pdf"
+
 ---

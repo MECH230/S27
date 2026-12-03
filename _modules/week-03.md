@@ -1,31 +1,28 @@
 ---
 title: Week 03
 contents:
-  - date: 2026-09-15
+  - date: 2027-01-26
+    items:
+      - type: lecture
+        topics:
+          - Polar coordinates
+          - Cylindrical polar coordinates
+      - type: problem_set
+        title: Set 05 - Cylindrical Polar Coordinates
+        description: Cylindrical Polar Coordinates
+        link: "/S27/assets/problem_sets/set05_cylinderical_polar_coordinates.pdf"
+        solution_link: "/S27/assets/problem_sets/set05_cylinderical_polar_coordinates_solutions.pdf"
+
+  - date: 2027-01-28
     items:
       - type: lecture
         topics:
           - Cylindrical polar coordinates, cont.
 
-  - date: 2026-09-15
+  - date: 2027-01-28
     items:
       - type: exercise
         topics:
           - Relative motion between translating rigid bodies
 
-  - date: 2026-09-17
-    items:
-      - type: lecture
-        topics:
-          - The Serret-Frenet Basis
-          - The Serret-Frenet Triad (Curvature of a plane curve)
-          - A particle moving on a curve vs. a particle moving on a surface
-      - type: problem_set
-        title: Set 07 - Serret Frenet Basis
-        description: The Serret-Frenet Triad (Kinematics and kinetics)
-        link: "/F26/assets/problem_sets/set07_serret_frenet.pdf"
-        solution_link: "/F26/assets/problem_sets/set07_serret_frenet_solutions.pdf"
-
 ---
-
-
