@@ -5,7 +5,7 @@ contents:
     items:
       - type: lecture
         topics:
-          - Velocity, position, acceleration and arc-length
+          - Particle kinematics
           - Rectilinear Motion
       - type: problem_set
         title: Set 03 - Rectlinear Motion
@@ -17,8 +17,7 @@ contents:
       - type: lecture
         topics:
           - BoLM
-          - Four steps to solve a problem
-          - Introducing `Degrees of Freedom` and `Equations of Motion`
+          - Introducing Degrees of Freedom and Equations of Motion
       - type: problem_set
         title: Set 04 - BoLM
         description: Vector Calculus
