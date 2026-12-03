@@ -7,7 +7,6 @@ contents:
         topics:
           - The Serret-Frenet Basis
           - The Serret-Frenet Triad (Curvature of a plane curve)
-          - A particle moving on a curve vs. a particle moving on a surface
       - type: problem_set
         title: Set 07 - Serret Frenet Basis
         description: The Serret-Frenet Triad (Kinematics and kinetics)
@@ -17,7 +16,8 @@ contents:
     items:
       - type: lecture
         topics:
-          - Serret-Frenet basis, cont.
+          - Relative motion & corotational bases
+          - A particle moving on a curve vs. a particle moving on a surface
 
   - date: 2027-02-04
     items:

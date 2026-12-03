@@ -17,6 +17,11 @@ contents:
       - type: lecture
         topics:
           - Cylindrical polar coordinates, cont.
+          - Constrained motion
+      - type: problem_set
+        title: Set 06 - Constrained Motion
+        description: Constrained Motion
+        link: "/S27/assets/problem_sets/set06_contrained_motion.pdf"
 
   - date: 2027-01-28
     items:
