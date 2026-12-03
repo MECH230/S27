@@ -19,96 +19,98 @@ timeline:
 schedule:
   - name: Monday
     events:
-      - name: Section 1
+      - name: Sec. 1 Lecture
         start: 9:00 AM
         end: 9:50 AM
         class: lecture
-      - name: Section 5
+      - name: Sec. 5 Lecture
         start: 10:00 AM
         end: 10:50 AM
         class: lecture
-      - name: Section 3
+      - name: Sec. 3 Lecture
         start: 11:00 AM
         end: 11:50 AM
         class: lecture
-      - name: Section 3
+      - name: Sec. 3 Exercise
         start: 12:00 PM
         end: 12:50 PM
-        class: lecture half-left
-      - name: Section 6
+        class: exercise-session half-left
+      - name: Sec. 6 Lecture
         start: 12:30 PM
         end: 1:45 PM
         class: lecture half-right
-      - name: Section 6
+      - name: Sec. 6 Exercise
         start: 2:00 PM
         end: 2:50 PM
-        class: lecture
+        class: exercise-session
   - name: Tuesday
     events:
-      - name: Section 4
+      - name: Sec. 4 Lecture
         start: 8:00 AM
         end: 9:15 AM
         class: lecture
-      - name: Section 2
+      - name: Sec. 2 Lecture
         start: 9:30 AM
         end: 10:45 AM
         class: lecture
-      - name: Section 2
+      - name: Sec. 2 Exercise
         start: 2:00 PM
         end: 2:50 PM
-        class: lecture
+        class: exercise-session
+        location: Wafic Itani
   - name: Wednesday
     events:
-      - name: Section 1
+      - name: Sec. 1 Lecture
         start: 9:00 AM
         end: 9:50 AM
         class: lecture
-      - name: Section 5
+      - name: Sec. 5 Lecture
         start: 10:00 AM
         end: 10:50 AM
         class: lecture
-      - name: Section 3
+      - name: Sec. 3 Lecture
         start: 11:00 AM
         end: 11:50 AM
         class: lecture
-      - name: Section 5
+      - name: Sec. 5 Exercise
         start: 12:00 PM
         end: 12:50 PM
-        class: lecture half-left
-      - name: Section 6
+        class: exercise-session half-left
+      - name: Sec. 6 Lecture
         start: 12:30 PM
         end: 1:45 PM
         class: lecture half-right
   - name: Thursday
     events:
-      - name: Section 4
+      - name: Sec. 4 Lecture
         start: 8:00 AM
         end: 9:15 AM
         class: lecture
-      - name: Section 2
+      - name: Sec. 2 Lecture
         start: 9:30 AM
         end: 10:45 AM
         class: lecture
-      - name: Section 4
+      - name: Sec. 4 Exercise
         start: 2:00 PM
         end: 2:50 PM
-        class: lecture
+        class: exercise-session
+        location: Karim Braidi
   - name: Friday
     events:
-      - name: Section 1
+      - name: Sec. 1 Lecture
         start: 9:00 AM
         end: 9:50 AM
         class: lecture
-      - name: Section 5
+      - name: Sec. 5 Lecture
         start: 10:00 AM
         end: 10:50 AM
         class: lecture
-      - name: Section 3
+      - name: Sec. 3 Lecture
         start: 11:00 AM
         end: 11:50 AM
         class: lecture
-      - name: Section 1
+      - name: Sec. 1 Exercise
         start: 12:00 PM
         end: 12:50 PM
-        class: lecture
+        class: exercise-session
 ---
