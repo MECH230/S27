@@ -5,8 +5,13 @@ contents:
     items:
       - type: lecture
         topics:
-        - No Class 
-        - Fall Break
+        - Relative motion of particles with respect to a rigid body
+
+  - date: 2027-03-23
+    items:
+      - type: exercise
+        topics:
+        - TBD
 
   - date: 2027-03-25
     items:

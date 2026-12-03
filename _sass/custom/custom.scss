@@ -83,37 +83,12 @@ summary {
     min-width: 180px;
   }
 
-  &.homework-table th:nth-child(2) {
-    min-width: 260px;
+  th:nth-child(5) {
+    min-width: 200px;
   }
 
   tr.week-start td {
     border-top: 2px solid #d4cfd6;
-  }
-}
-
-.cal-tabs {
-  display: flex;
-  gap: 4px;
-  border-bottom: 2px solid #840032;
-  margin-bottom: 16px;
-
-  .cal-tab {
-    font: inherit;
-    font-weight: 600;
-    padding: 8px 18px;
-    border: 1px solid #d4cfd6;
-    border-bottom: none;
-    border-radius: 6px 6px 0 0;
-    background: #f5f6fa;
-    color: #5c5962;
-    cursor: pointer;
-  }
-
-  .cal-tab[aria-selected="true"] {
-    background: #840032;
-    border-color: #840032;
-    color: #fff;
   }
 }
 
@@ -135,4 +110,69 @@ summary {
 
 .calendar-table tr[id] {
   scroll-margin-top: 70px;
+}
+
+.cal-sub {
+  color: #5c5962;
+  font-size: 0.9em;
+}
+
+// Course pages as a bar across the top instead of a sidebar (desktop widths)
+@media (min-width: 50rem) {
+  .side-bar {
+    position: sticky !important;
+    top: 0;
+    z-index: 10;
+    width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    align-items: center;
+    border-right: 0 !important;
+    border-bottom: 1px solid #eeebee;
+    padding: 0 1rem;
+  }
+
+  .side-bar .site-header {
+    width: auto !important;
+    min-height: 0 !important;
+    border-bottom: 0 !important;
+    padding-right: 1.5rem;
+  }
+
+  .side-bar .site-nav {
+    display: block !important;
+    flex: 1;
+    overflow: visible !important;
+    padding: 0 !important;
+  }
+
+  .side-bar .site-nav .nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    margin: 0;
+  }
+
+  .side-bar .site-nav .nav-list .nav-list-item .nav-list-link {
+    min-height: 0;
+    padding: 0.5rem 0.9rem !important;
+    border-radius: 6px;
+    font-size: 15px !important;
+  }
+
+  .side-bar .site-nav .nav-list .nav-list-item .nav-list-expander {
+    display: none;
+  }
+
+  .side-bar .site-footer {
+    display: none !important;
+  }
+
+  .main {
+    max-width: 66.5rem !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
 }

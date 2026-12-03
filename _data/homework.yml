@@ -1,56 +1,58 @@
-# Homework schedule. Fill in released and due as dates (YYYY-MM-DD) when they are set; empty shows TBD.
+# Homework schedule (shown in the Homework column of the calendar).
+# released: the date a homework is posted, matched to the lecture that covers its topic.
+# due: fill in as YYYY-MM-DD; empty shows "due TBD".
 - number: "00"
   title: Motion Capture
   work: Individual
-  released:
+  released: 2027-01-14
   due:
 - number: "01"
   title: Projectile with Drag
   work: Individual
-  released:
+  released: 2027-01-21
   due:
 - number: "02"
   title: Spring Pendulum
   work: Individual
-  released:
+  released: 2027-01-26
   due:
 - number: "03"
   title: Bases on a Helix
   work: Individual
-  released:
+  released: 2027-02-02
   due:
 - number: "04"
   title: Springs and Vibrations
   work: Individual
-  released:
+  released: 2027-02-11
   due:
 - number: "05"
   title: Stick-Slip Friction
   work: Individual
-  released:
+  released: 2027-02-16
   due:
 - number: "06"
   title: "A Bouncing Ball: Energy, Motion Capture, and the Coefficient of Restitution"
   work: Individual
-  released:
+  released: 2027-03-02
   due:
 - number: "07"
   title: Orbital Mechanics
   work: Individual
-  released:
+  released: 2027-03-09
   due:
 - number: "08"
   title: Ball Toss on a Merry-Go-Round
   work: Individual
-  released:
+  released: 2027-03-23
   due:
 - number: "09"
   title: A Hopping Hoop
   work: Individually or in pairs
-  released:
+  released: 2027-03-30
   due:
 - number: "10"
   title: "Ding-Ding, Ding-Ding: The Bouncing Clapper"
   work: Individually or in pairs
-  released:
+  released: 2027-04-13
   due:
