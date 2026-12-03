@@ -30,7 +30,7 @@ description: Listing of course modules and topics.
       <td class="cal-date">{{ day.name | date: "%a %b %-d" }}</td>
       <td>
       {%- for entry in day.items %}{% for item in entry.items %}
-        {%- if item.type == 'lecture' %}{% for topic in item.topics %}<div>{{ topic }}</div>{% endfor %}
+        {%- if item.type == 'lecture' %}{% for topic in item.topics %}<div>{{ topic | markdownify | remove: "<p>" | remove: "</p>" | strip }}</div>{% endfor %}
         {%- elsif item.type == 'exam' %}<span class="label label-red">EXAM</span> {{ item.title }}
         {%- elsif item.type == 'holiday' %}<span class="label">HOLIDAY</span> {{ item.title }}
         {%- endif %}
@@ -38,7 +38,7 @@ description: Listing of course modules and topics.
       </td>
       <td>
       {%- for entry in day.items %}{% for item in entry.items %}
-        {%- if item.type == 'exercise' %}{% for topic in item.topics %}<div>{{ topic }}</div>{% endfor %}{% endif %}
+        {%- if item.type == 'exercise' %}{% for topic in item.topics %}<div>{{ topic | markdownify | remove: "<p>" | remove: "</p>" | strip }}</div>{% endfor %}{% endif %}
       {%- endfor %}{% endfor %}
       </td>
       <td>
