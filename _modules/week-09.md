@@ -16,10 +16,6 @@ contents:
       - type: exercise
         topics:
           - Rigid body dynamics
-      # - type: problem_set
-      #   title: Discussion 08 Extra Problems
-      #   description: Discussion 08 Extra Problems
-      #   link: "https://drive.google.com/file/d/1TjLyPmIOZe3-FzZSBUetrTKB9M6v-OFV/view?usp=sharing"
 
   - date: 2027-03-11
     items:

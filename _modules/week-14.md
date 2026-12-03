@@ -26,10 +26,6 @@ contents:
         title: Set 22 - Impulse Momentum for RB
         description: Impulse Momentum for RB
         link: "/S27/assets/problem_sets/set22_RB_impulse_momentum.pdf"
-      - type: problem_set
-        title: Set 22extra - Impulse Momentum for RB
-        description: Impulse Momentum for RB
-        link: "https://drive.google.com/file/d/1UMFwZyc7cdE6GUVjGfrbkYWeHB6t2tUo/view?usp=sharing"
 
   - date: 2027-04-15
     items:
