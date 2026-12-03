@@ -10,14 +10,14 @@ seo:
 
 # Sections
 
-| Section | Lecture | Exercise Session | Instructor |
-| -- | -- | -- | -- |
-| 1 | MWF 9:00-9:50 AM | F 12:00-12:50 PM | Jihad Kasamani |
-| 2 | TR 9:30-10:45 AM | T 2:00-2:50 PM, with Wafic Itani | Theresa Honein |
-| 3 | MWF 11:00-11:50 AM | M 12:00-12:50 PM | Jihad Kasamani |
-| 4 | TR 8:00-9:15 AM | R 2:00-2:50 PM, with Karim Braidi | Theresa Honein |
-| 5 | MWF 10:00-10:50 AM | W 12:00-12:50 PM | Jihad Kasamani |
-| 6 | MW 12:30-1:45 PM | M 2:00-2:50 PM | TBD |
+| Section | Students | Lecture | Instructor | Exercise Session |
+| -- | -- | -- | -- | -- |
+| 1 | Industrial Engineering | MWF 9:00-9:50 AM | Jihad Kasamani | F 12:00-12:50 PM, with Jihad Kasamani |
+| 2 | Mechanical Engineering | TR 9:30-10:45 AM | Theresa Honein | T 2:00-2:50 PM, with Wafic Itani |
+| 3 | Industrial Engineering | MWF 11:00-11:50 AM | Jihad Kasamani | M 12:00-12:50 PM, with Jihad Kasamani |
+| 4 | Mechanical Engineering | TR 8:00-9:15 AM | Theresa Honein | R 2:00-2:50 PM, with Karim Braidi |
+| 5 | Industrial Engineering | MWF 10:00-10:50 AM | Jihad Kasamani | W 12:00-12:50 PM, with Jihad Kasamani |
+| 6 | Mechanical Engineering | MW 12:30-1:45 PM | TBD | M 2:00-2:50 PM |
 
 # Lecture Notes
 You can access the lecture notes [here](https://mech230.github.io/notes/).
