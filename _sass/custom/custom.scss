@@ -86,3 +86,48 @@ summary {
     border-top: 2px solid #d4cfd6;
   }
 }
+
+.cal-tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 2px solid #840032;
+  margin-bottom: 16px;
+
+  .cal-tab {
+    font: inherit;
+    font-weight: 600;
+    padding: 8px 18px;
+    border: 1px solid #d4cfd6;
+    border-bottom: none;
+    border-radius: 6px 6px 0 0;
+    background: #f5f6fa;
+    color: #5c5962;
+    cursor: pointer;
+  }
+
+  .cal-tab[aria-selected="true"] {
+    background: #840032;
+    border-color: #840032;
+    color: #fff;
+  }
+}
+
+.cal-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.cal-note {
+  color: #5c5962;
+}
+
+.calendar-table tr.this-week td {
+  background: #fbeef2;
+}
+
+.calendar-table tr[id] {
+  scroll-margin-top: 70px;
+}
