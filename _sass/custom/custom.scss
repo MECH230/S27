@@ -142,7 +142,9 @@ summary {
   }
 
   .side-bar .site-nav {
-    display: block !important;
+    display: flex !important;
+    flex-wrap: wrap;
+    gap: 0.25rem;
     flex: 1;
     overflow: visible !important;
     padding: 0 !important;

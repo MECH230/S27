@@ -19,15 +19,6 @@ seo:
 | 5 | Industrial Engineering | MWF 10:00-10:50 AM | Jihad Kasamani | W 12:00-12:50 PM, with Jihad Kasamani |
 | 6 | Mechanical Engineering | MW 12:30-1:45 PM | TBD | M 2:00-2:50 PM |
 
-# Lecture Notes
-You can access the lecture notes [here](https://mech230.github.io/notes/).
-
-# My Grades
-Sign in with your AUB email to see your grades [here](https://mech230.github.io/notes/grades.html).
-
-# Gradescope
-All the homework is posted on and submitted through [Gradescope](https://www.gradescope.com/courses/1350939).
-
 # Exam Schedule
 
 | Exam | Sections | Date | Location |

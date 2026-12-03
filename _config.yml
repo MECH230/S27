@@ -46,6 +46,10 @@ nav_external_links:
     url: https://mech230.github.io/notes/
     hide_icon: true
     opens_in_new_tab: false
+  - title: Gradescope
+    url: https://www.gradescope.com/courses/1350939
+    hide_icon: true
+    opens_in_new_tab: true
 aux_links:
   My Grades:
     - 'https://mech230.github.io/notes/grades.html'
