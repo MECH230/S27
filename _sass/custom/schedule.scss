@@ -105,6 +105,20 @@
       width: 50%;
     }
 
+    &.half-left,
+    &.half-right {
+      padding: 2px 4px;
+
+      .name,
+      .time,
+      .location {
+        font-size: 10px !important;
+        line-height: 1.25;
+        overflow-wrap: normal;
+        word-break: normal;
+      }
+    }
+
     &.exercise-session {
       background-color: #11b584;
     }
