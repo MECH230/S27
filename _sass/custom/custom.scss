@@ -51,3 +51,27 @@ summary {
     }
   }
 }
+
+// Calendar page as one table
+.calendar-table {
+  td, th {
+    vertical-align: top;
+  }
+
+  td div + div {
+    margin-top: 2px;
+  }
+
+  .cal-week {
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .cal-date {
+    white-space: nowrap;
+  }
+
+  tr.week-start td {
+    border-top: 2px solid #d4cfd6;
+  }
+}
