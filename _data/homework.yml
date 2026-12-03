@@ -1,11 +1,6 @@
 # Homework schedule (shown in the Homework column of the calendar).
 # released: the date a homework is posted, matched to the lecture that covers its topic.
 # due: fill in as YYYY-MM-DD; empty shows "due TBD".
-- number: "00"
-  title: Motion Capture
-  work: Individual
-  released: 2027-01-14
-  due:
 - number: "01"
   title: Projectile with Drag
   work: Individual

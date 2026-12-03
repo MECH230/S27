@@ -52,7 +52,7 @@ description: Listing of course modules and topics.
       {%- for hw in site.data.homework %}
         {%- assign rel = hw.released | date: "%Y-%m-%d" %}
         {%- assign due = hw.due | date: "%Y-%m-%d" %}
-        {%- if rel == today_key %}<div><span class="label label-red">POSTED</span> HW{{ hw.number }} - {{ hw.title }} <span class="cal-sub">({% if hw.due %}due {{ hw.due | date: "%a %b %-d" }}{% else %}due TBD{% endif %}{% if hw.work contains "pairs" %}; pairs allowed{% endif %})</span></div>{% endif %}
+        {%- if rel == today_key %}<div>HW{{ hw.number }} - {{ hw.title }} <span class="cal-sub">({% if hw.due %}due {{ hw.due | date: "%a %b %-d" }}{% else %}due TBD{% endif %}{% if hw.work contains "pairs" %}; pairs allowed{% endif %})</span></div>{% endif %}
         {%- if hw.due and due == today_key %}<div><span class="label label-red">DUE</span> HW{{ hw.number }} - {{ hw.title }}</div>{% endif %}
       {%- endfor %}
       </td>
