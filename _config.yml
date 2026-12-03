@@ -41,6 +41,11 @@ nav:
   - title: Staff
     url: /staff/
 
+nav_external_links:
+  - title: Notes
+    url: https://mech230.github.io/notes/
+    hide_icon: true
+    opens_in_new_tab: false
 aux_links:
   My Grades:
     - 'https://mech230.github.io/notes/grades.html'

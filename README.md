@@ -1,7 +1,7 @@
 ---
 layout: home
-title: MECH230 Dynamics
-nav_exclude: true
+title: Home
+nav_order: 1
 permalink: /:path/
 seo:
   type: Course
