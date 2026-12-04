@@ -6,7 +6,6 @@ contents:
       - type: lecture
         topics:
           - The Serret-Frenet Basis
-          - The Serret-Frenet Triad (Curvature of a plane curve)
       - type: problem_set
         title: Set 07 - Serret Frenet Basis
         description: The Serret-Frenet Triad (Kinematics and kinetics)
