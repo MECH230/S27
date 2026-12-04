@@ -5,6 +5,6 @@ contents:
     items:
       - type: lecture
         topics:
-          - Lagrangian Mechanics
+          - Revision
 
 ---

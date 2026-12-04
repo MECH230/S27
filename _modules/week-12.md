@@ -5,16 +5,6 @@ contents:
     items:
       - type: lecture
         topics:
-        - Rolling and Sliding
-      - type: problem_set
-        title: Set 17 - Rolling and Sliding
-        description: Rolling and Sliding
-        link: "/S27/assets/problem_sets/set17_rolling_and_sliding.pdf"
-
-  - date: 2027-04-01
-    items:
-      - type: lecture
-        topics:
           - Moments of Inertia
           - Parallel axis theorem
       - type: problem_set
@@ -24,6 +14,16 @@ contents:
       - type: reading
         title: Moments of inertia of common shapes
         link: "https://drive.google.com/file/d/1DxU3drUxiPzQgW9u-QsdPsVf8NP3gh6U/view?usp=sharing"
+
+  - date: 2027-04-01
+    items:
+      - type: lecture
+        topics:
+        - Rigid Bodies in Translation
+      - type: problem_set
+        title: Set 19 - RB Translation
+        description: RB Translation
+        link: "/S27/assets/problem_sets/set19_RB_translation.pdf"
 
   - date: 2027-04-01
     items:
