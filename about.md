@@ -44,6 +44,8 @@ The main points are summarized below.
 
 We will drop the 3 lowest quiz grades. This policy is intended to accommodate any potential absences during the semester. Please use this policy only as a last resort.
 
+**If you score below 20% on any exam (Midterm I, Midterm II, or the Final), you may fail the course, regardless of your overall grade.**
+
 In accordance with departmental guidelines, the mean GPA for the course will be approximately in the B range. 
 
 The exam solutions will be posted on the class website.
