@@ -4,9 +4,11 @@
 
   .staffer-image {
     border-radius: 50%;
+    flex-shrink: 0;
     height: 100px;
     margin-right: $sp-4;
-    width: auto;
+    object-fit: cover;
+    width: 100px;
   }
 
   .anchor-heading {
