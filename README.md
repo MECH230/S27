@@ -28,6 +28,32 @@ seo:
 | Exam 2 | Industrial | Saturday April 10, 8:00-10:00 AM | Nicely 500 |
 | Final Exam | All | TBD | TBD |
 
+# Staff
+
+
+## Instructors
+
+{% assign instructors = site.staffers | where: 'role', 'Instructor' %}
+{% for staffer in instructors %}
+{{ staffer }}
+{% endfor %}
+
+{% assign teaching_assistants = site.staffers | where: 'role', 'Teaching Assistant' %}
+{% assign num_teaching_assistants = teaching_assistants | size %}
+{% if num_teaching_assistants != 0 %}
+## Teaching Assistants
+
+{% for staffer in teaching_assistants %}
+{{ staffer }}
+{% endfor %}
+{% endif %}
+
+# Weekly Schedule
+
+{% for schedule in site.schedules %}
+{{ schedule }}
+{% endfor %}
+
 # Previous Exams
 
 | Semester | Exam 1 | Solution | Exam 2 | Solution | Final | Final Formula Sheet | Solution |
@@ -38,12 +64,7 @@ seo:
 | Fall 2025 | [Exam](https://drive.google.com/file/d/1nrPkYI2iM1mtgwJxyp7pV66qxYcd9MV_/view?usp=share_link) | [Solution](https://drive.google.com/file/d/1HpGTfD8QvgDmln2VKW7LqZqJMbCRcira/view?usp=share_link) | [Exam](https://drive.google.com/file/d/12MxcHv3Gwhap5vtBWeNPddgl7mroWAAx/view?usp=sharing) | [Solution](https://drive.google.com/file/d/1a0GL6SPSgPAYbfz0NHYVZj8QCMXZBwYq/view?usp=sharing) | [Final](https://drive.google.com/file/d/1lzWcsUxHGZTbVdaGmjV9nm8gS62GeNW9/view?usp=sharing) | [Final Formula Sheet](https://drive.google.com/file/d/11Snv69DQAaOyg1qar8aFNsRNqMIoEmEe/view?usp=sharing) | [Solution](https://drive.google.com/file/d/1463SDyeWoAWt0Y1y0MKxdNaAytmW8vLm/view?usp=share_link) |
 | Spring 2026 | [Exam](https://drive.google.com/file/d/1DUjaUj2AC5YKAWlkOtVotJmFWw-NvYDa/view?usp=sharing) | [Solution](https://drive.google.com/file/d/1ZtAET8MZH3gT2Z-PPG0ipM8v-Qh5M4Hn/view?usp=sharing) | not given | — | [Final](https://drive.google.com/file/d/1taMFvwGNIYtqS241aiKIDyl3Zii0mh6w/view?usp=sharing) | [Final Formula Sheet](https://drive.google.com/file/d/1f__W1Ej1BfsAYAc3yJHR8BD1tiZAOYGO/view?usp=sharing) | [Solution](https://drive.google.com/file/d/1TJLdsf_Bqwc5KaZifnqr4_HiY-vmJDF9/view?usp=sharing) |
 | Summer 2026 | [Exam](https://drive.google.com/file/d/190IE8Z9UcLHdcdzn6Kywyh_aj1V1dxQJ/view?usp=sharing) | [Solution](https://drive.google.com/file/d/1q5xjwjdwid27B91VbHAGSXgJuRK5xHNw/view?usp=sharing) | [Exam](https://drive.google.com/file/d/1O7xkBKvsEvHhxMFSV3SdUBuD5mSkvduc/view?usp=sharing) | [Solution](https://drive.google.com/file/d/1bdIIvDAMHGwJLNE7fw5zqjpuMpQ8EQBM/view?usp=sharing) | [Final](assets/exams/Su26_Final_questions.pdf) | [Final Formula Sheet](assets/exams/Su26_Final_formulas.pdf) | [Solution](assets/exams/Su26_Final_solutions.pdf) |
-| Fall 2026 | [Exam](assets/exams/F26_Exam1_questions.pdf) | [Solution](assets/exams/F26_Exam1_solutions.pdf) | [Exam](assets/exams/F26_Exam2_questions.pdf) | [Solution](assets/exams/F26_Exam2_solutions.pdf) | — | — | — |
-
-# Advice From Previous MECH230 Students
-
-Read what students from previous semesters wish they had known: [Advice from previous students](advice/).
-
+| Fall 2026 | [Exam](assets/exams/F26_Exam1_questions.pdf) | [Solution](assets/exams/F26_Exam1_solutions.pdf) | [Exam](assets/exams/F26_Exam2_questions.pdf) | [Solution](assets/exams/F26_Exam2_solutions.pdf) | [Final](assets/exams/F26_Final_questions.pdf) | [Final Formula Sheet](assets/exams/F26_Final_formulas.pdf) | [Solution](assets/exams/F26_Final_solutions.pdf) |
 
 # Contributors to website and content
 Many thanks to (in no particular order)

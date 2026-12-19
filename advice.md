@@ -1,5 +1,6 @@
 ---
 layout: page
+nav_order: 5
 title: Advice
 permalink: /advice/
 description: Advice from students who took MECH230 in previous semesters.

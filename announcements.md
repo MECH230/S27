@@ -1,5 +1,6 @@
 ---
 layout: page
+nav_order: 2
 title: Announcements
 nav_exclude: false
 description: A feed containing all of the class announcements.

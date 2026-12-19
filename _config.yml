@@ -13,7 +13,7 @@
 # you will see them accessed via {{ site.title }}, {{ site.github_repo }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: MECH230
+title: MECH230 S27
 tagline: Undergraduate Dynamics Course Website
 description: American University of Beirut
 author: Theresa Honein
@@ -27,6 +27,9 @@ color_scheme: aub
 search_enabled: true
 heading_anchors: true
 permalink: pretty
+callouts:
+  important:
+    color: red
 
 # Navigation
 nav:
@@ -36,10 +39,6 @@ nav:
     url: /calendar/
   - title: Syllabus
     url: /syllabus/
-  - title: Schedule
-    url: /schedule/
-  - title: Staff
-    url: /staff/
   - title: Advice
     url: /advice/
 
