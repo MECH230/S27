@@ -181,3 +181,72 @@ summary {
     margin-right: auto !important;
   }
 }
+
+// Advice page
+.advice-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 16px 0 4px;
+}
+
+.advice-chip {
+  font: inherit;
+  font-size: 0.9em;
+  padding: 4px 12px;
+  border: 1px solid #d6cfd3;
+  border-radius: 999px;
+  background: #fff;
+  color: #27262b;
+  cursor: pointer;
+
+  &:hover { border-color: #840032; }
+
+  &.is-active {
+    background: #840032;
+    border-color: #840032;
+    color: #fff;
+  }
+}
+
+.advice-shuffle { margin-left: auto; }
+
+.advice-count {
+  color: #5c5962;
+  font-size: 0.9em;
+}
+
+.advice-feed {
+  column-gap: 16px;
+
+  @include mq(md) { columns: 2; }
+}
+
+.advice-card {
+  break-inside: avoid;
+  margin: 0 0 16px;
+  padding: 14px 16px 10px;
+  background: #fff;
+  border: 1px solid #ece7ea;
+  border-left: 3px solid #840032;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+
+  &[hidden] { display: none; }
+
+  blockquote {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 1em;
+    line-height: 1.5;
+    color: #27262b;
+  }
+
+  figcaption {
+    margin-top: 8px;
+    font-size: 0.8em;
+    color: #5c5962;
+  }
+}

@@ -40,6 +40,8 @@ nav:
     url: /schedule/
   - title: Staff
     url: /staff/
+  - title: Advice
+    url: /advice/
 
 nav_external_links:
   - title: Notes

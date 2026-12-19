@@ -42,7 +42,7 @@ seo:
 
 # Advice From Previous MECH230 Students
 
-[Fall 2024](https://drive.google.com/file/d/1V-WsJTOG-jVP-Rmg3bJIOXwXUHOzCpyk/view?usp=sharing), [Spring 2025](https://drive.google.com/file/d/1WCcY9BbItUS-yxhUW9iOcwbvPE2n6ung/view?usp=sharing), [Fall 2025](https://drive.google.com/file/d/1DHo122XxRBjDnnLu-oa2J9go5XyyJKhX/view?usp=sharing), [Spring 2026](https://drive.google.com/file/d/1pt9poQjbf9oSvD6GU0OYMWMLsSOqAbhO/view?usp=sharing)
+Read what students from previous semesters wish they had known: [Advice from previous students](advice/).
 
 
 # Contributors to website and content
