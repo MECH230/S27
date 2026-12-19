@@ -12,14 +12,6 @@ description: >-
 MECH 230: Dynamics, Spring 2026-2027. Maroun Semaan Faculty of Engineering and Architecture, Department of Mechanical Engineering.
 {:.fs-5 .fw-300}
 
-## Table of contents
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
----
-
 ## General Course Information
 
 | | |
