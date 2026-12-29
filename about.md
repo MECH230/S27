@@ -134,7 +134,9 @@ For each concept we cover, a corresponding problem set is posted. We solve some 
 
 Per AUB policy, students who miss more than one-fifth of the sessions of a course before the withdrawal deadline can be withdrawn from the course by the instructor.
 
-Please arrive on time: late arrivals disrupt everyone. If you are late to class repeatedly, you may be denied entry.
+Please arrive on time: late arrivals disrupt everyone. If you are late to class, you may be denied entry.
+
+Please also stay in the room during class. Walking in and out is distracting and disrespectful to your classmates and instructor, and you may be asked to leave for the rest of the session. If you need to step out for a good reason, just let me know.
 
 ## Exams
 
