@@ -17,16 +17,18 @@ seo:
 | 3 | Industrial Engineering | MWF 11:00-11:50 AM | Jihad Kasamani | M 12:00-12:50 PM, with Jihad Kasamani |
 | 4 | Mechanical Engineering | TR 8:00-9:15 AM | Theresa Honein | R 2:00-2:50 PM, with Karim Braidi |
 | 5 | Industrial Engineering | MWF 10:00-10:50 AM | Jihad Kasamani | W 12:00-12:50 PM, with Jihad Kasamani |
-| 6 | Mechanical Engineering | MW 12:30-1:45 PM | TBD | M 2:00-2:50 PM |
+| 6 | Mechanical Engineering | MW 12:30-1:45 PM | Hussein Hussein | M 2:00-2:50 PM |
 
 # Exam Schedule
 
 | Exam | Sections | Date | Location |
 | -- | -- | -- | -- |
-| Exam 1 | ME and Industrial | Saturday February 20, 8:00-9:30 AM | Nicely 500 & Nicely 325 |
-| Exam 2 | ME | Saturday March 20, 8:00-10:00 AM | IOEC224A & IOEC210B |
-| Exam 2 | Industrial | Saturday April 10, 8:00-10:00 AM | Nicely 500 |
-| Final Exam | All | TBD | TBD |
+| Exam 1 | 1, 2, 3, 4, 5 | Saturday February 20, 8:00-9:30 AM | Nicely 500 & Nicely 325 |
+| Exam 2 | 2, 4 | Saturday March 20, 8:00-10:00 AM | IOEC224A & IOEC210B |
+| Exam 2 | 1, 3, 5 | Saturday April 10, 8:00-10:00 AM | Nicely 500 |
+| Final Exam | 1, 2, 3, 4, 5 | TBD | TBD |
+
+Section 6 has separate exams, organized by Professor Hussein Hussein.
 
 # Staff
 

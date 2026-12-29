@@ -19,14 +19,6 @@ timeline:
 schedule:
   - name: Monday
     events:
-      - name: Sec. 6 Lecture
-        start: 12:30 PM
-        end: 1:45 PM
-        class: lecture
-      - name: Sec. 6 Exercise
-        start: 2:00 PM
-        end: 2:50 PM
-        class: exercise-session
   - name: Tuesday
     events:
       - name: Sec. 4 Lecture
@@ -44,10 +36,6 @@ schedule:
         location: Wafic Itani
   - name: Wednesday
     events:
-      - name: Sec. 6 Lecture
-        start: 12:30 PM
-        end: 1:45 PM
-        class: lecture
   - name: Thursday
     events:
       - name: Sec. 4 Lecture
