@@ -27,7 +27,7 @@ MECH 230: Dynamics, Spring 2026-2027. Maroun Semaan Faculty of Engineering and A
 
 ## Instructors and Teaching Assistants
 
-- **Dr. Theresa Honein** (Course Coordinator and Instructor): Bechtel 532, extension 3429, th72 at aub.edu.lb. Office hours: Tuesdays and Thursdays 11:00 AM-12:30 PM, Wednesdays 3:00-6:00 PM, in Bechtel 532.
+- **Dr. Theresa Honein** (Instructor): Bechtel 532, extension 3429, th72 at aub.edu.lb. Office hours: Tuesdays and Thursdays 11:00 AM-12:30 PM, Wednesdays 3:00-6:00 PM, in Bechtel 532.
 - The full teaching team, with exercise sessions and office hours, is listed under [Staff]({{ site.baseurl }}/#staff) on the home page.
 
 ## Course Description
