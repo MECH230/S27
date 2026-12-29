@@ -8,6 +8,26 @@ seo:
   name: MECH230 Dynamics
 ---
 
+# Staff: Sections 2 & 4 (for Mechanical Engineers)
+{: #staff }
+
+## Instructors
+
+{% assign instructors = site.staffers | where: 'role', 'Instructor' %}
+{% for staffer in instructors %}
+{{ staffer }}
+{% endfor %}
+
+{% assign teaching_assistants = site.staffers | where: 'role', 'Teaching Assistant' %}
+{% assign num_teaching_assistants = teaching_assistants | size %}
+{% if num_teaching_assistants != 0 %}
+## Teaching Assistants
+
+{% for staffer in teaching_assistants %}
+{{ staffer }}
+{% endfor %}
+{% endif %}
+
 # Sections
 
 | Section | Students | Lecture | Instructor | Exercise Session |
@@ -29,26 +49,6 @@ seo:
 | Final Exam | 1, 2, 3, 4, 5 | TBD | TBD |
 
 Section 6 has separate exams, organized by Professor Hussein Hussein.
-
-# Staff
-
-
-## Instructors
-
-{% assign instructors = site.staffers | where: 'role', 'Instructor' %}
-{% for staffer in instructors %}
-{{ staffer }}
-{% endfor %}
-
-{% assign teaching_assistants = site.staffers | where: 'role', 'Teaching Assistant' %}
-{% assign num_teaching_assistants = teaching_assistants | size %}
-{% if num_teaching_assistants != 0 %}
-## Teaching Assistants
-
-{% for staffer in teaching_assistants %}
-{{ staffer }}
-{% endfor %}
-{% endif %}
 
 # Weekly Schedule
 
