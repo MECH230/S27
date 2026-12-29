@@ -8,7 +8,7 @@ Dear Students of Sections 2 and 4,
 
 Welcome to MECH 230. We are looking forward to a smooth and productive semester!
 
-Our first meeting will be during lecture on Thursday January 14: 8:00-9:15 AM for Section 4 and 9:30-10:45 AM for Section 2. The first exercise session is on Thursday January 14 at 2:00 PM for Section 4, and on Tuesday January 19 at 2:00 PM for Section 2. Please note that you are required to attend all classes and exercise sessions, including the first ones.
+Our first meeting will be during lecture on Thursday January 14: 8:00-9:15 AM for Section 4 and 9:30-10:45 AM for Section 2, both in Masri M207. The first exercise session is on Thursday January 14 at 2:00 PM in Bechtel 209 for Section 4, and on Tuesday January 19 at 2:00 PM in Masri M207 for Section 2. Please note that you are required to attend all classes and exercise sessions, including the first ones.
 
 Also, kindly complete the following pre-semester checklist:
 
