@@ -1,7 +1,8 @@
-<!-- ---
+---
 title: Week 2 Debrief
 week: 0
 date: 2026-01-24
+published: false
 ---
 
 
@@ -31,4 +32,4 @@ Wishing everyone a good weekend!
 
 Best,
 
-Theresa -->
+Theresa
