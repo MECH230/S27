@@ -34,6 +34,13 @@ Welcome to the course website for MECH 230 at the American University of Beirut.
 {% endfor %}
 {% endif %}
 
+# Weekly Schedule: Sections 2 & 4
+{: #weekly-schedule }
+
+{% for schedule in site.schedules %}
+{{ schedule }}
+{% endfor %}
+
 # Sections
 
 | Section | Students | Lecture | Instructor | Exercise Session |
@@ -55,13 +62,6 @@ Welcome to the course website for MECH 230 at the American University of Beirut.
 | Final Exam | 1, 2, 3, 4, 5 | TBD | TBD |
 
 Section 6 has separate exams, organized by Professor Hussein Hussein.
-
-# Weekly Schedule: Sections 2 & 4
-{: #weekly-schedule }
-
-{% for schedule in site.schedules %}
-{{ schedule }}
-{% endfor %}
 
 # Previous Exams
 
