@@ -6,8 +6,7 @@ contents:
       - type: lecture
         topics:
           - Power, work & energy
-          - Work-energy theorem & Energy conservation
-          - Gravitation force model
+          - Work-energy theorem
       - type: problem_set
         title: Set 11 - Power, Work and Energy
         description: Power, Work and Energy
@@ -23,11 +22,7 @@ contents:
     items:
       - type: lecture
         topics:
-          - Linear impulse and linear momentum
-          - Angular impulse and angular momentum
-      - type: problem_set
-        title: Set 12 - Momenta and Impulses for a Particle
-        description: Momenta and Impulses for a Particle
-        link: "/S27/assets/problem_sets/set12_impulse_and_momentum.pdf"
+          - Energy conservation
+          - Gravitation force model
 
 ---

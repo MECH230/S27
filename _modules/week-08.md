@@ -5,11 +5,12 @@ contents:
     items:
       - type: lecture
         topics:
-          - Collisions
+          - Linear impulse and linear momentum
+          - Angular impulse and angular momentum
       - type: problem_set
-        title: Set 13 - Collisions
-        description: Collisions
-        link: "/S27/assets/problem_sets/set13_collisions.pdf"
+        title: Set 12 - Momenta and Impulses for a Particle
+        description: Momenta and Impulses for a Particle
+        link: "/S27/assets/problem_sets/set12_impulse_and_momentum.pdf"
 
   - date: 2027-03-02
     items:
@@ -21,6 +22,10 @@ contents:
     items:
       - type: lecture
         topics:
-          - Collisions, cont.
+          - Collisions
+      - type: problem_set
+        title: Set 13 - Collisions
+        description: Collisions
+        link: "/S27/assets/problem_sets/set13_collisions.pdf"
 
 ---
