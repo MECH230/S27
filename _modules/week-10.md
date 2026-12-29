@@ -5,18 +5,17 @@ contents:
     items:
       - type: lecture
         topics:
-          - System of particles, cont.
+          - Kinematics of Rigid Bodies
+      - type: problem_set
+        title: Set 15 - Kinematics of Rigid Bodies
+        description: Kinematics of Rigid Bodies
+        link: "/S27/assets/problem_sets/set15_rigid_body_kinematics.pdf"
 
   - date: 2027-03-18
     items:
       - type: lecture
         topics:
-        - Kinematics of Rigid Bodies
-        - Instantaneous Center of Rotation 
-      - type: problem_set
-        title: Set 15 - Kinematics of Rigid Bodies
-        description: Kinematics of Rigid Bodies
-        link: "/S27/assets/problem_sets/set15_rigid_body_kinematics.pdf"
+          - Instantaneous Center of Rotation
       - type: problem_set
         title: Set 16 - IC and Motion wrt RB
         description: IC and Motion wrt RB
