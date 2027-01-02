@@ -8,9 +8,9 @@ contents:
           - Polar coordinates
           - Cylindrical polar coordinates
       - type: problem_set
-        title: Set 05 - Cylindrical Polar Coordinates
+        title: Set 06 - Cylindrical Polar Coordinates
         description: Cylindrical Polar Coordinates
-        link: "/S27/assets/problem_sets/set05_cylinderical_polar_coordinates.pdf"
+        link: "/S27/assets/problem_sets/set06_cylinderical_polar_coordinates.pdf"
 
   - date: 2027-01-28
     items:
@@ -19,9 +19,9 @@ contents:
           - Cylindrical polar coordinates, cont.
           - Constrained motion
       - type: problem_set
-        title: Set 06 - Constrained Motion
+        title: Set 07 - Constrained Motion
         description: Constrained Motion
-        link: "/S27/assets/problem_sets/set06_contrained_motion.pdf"
+        link: "/S27/assets/problem_sets/set07_contrained_motion.pdf"
 
   - date: 2027-01-28
     items:

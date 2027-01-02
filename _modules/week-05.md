@@ -12,7 +12,7 @@ contents:
         topics:
           - Spring force
       - type: problem_set
-        title: Set 09 - Linear Springs
-        link: "/S27/assets/problem_sets/set09_spring_force.pdf"
+        title: Set 10 - Linear Springs
+        link: "/S27/assets/problem_sets/set10_spring_force.pdf"
 
 ---

@@ -7,8 +7,8 @@ contents:
         topics:
           - Friction
       - type: problem_set
-        title: Set 10 - Friction
-        link: "/S27/assets/problem_sets/set10_friction_force.pdf"
+        title: Set 11 - Friction
+        link: "/S27/assets/problem_sets/set11_friction_force.pdf"
 
   - date: 2027-02-16
     items:

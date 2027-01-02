@@ -8,9 +8,9 @@ contents:
         - Relative motion of particles with respect to a rigid body
         - Rolling and Sliding
       - type: problem_set
-        title: Set 17 - Rolling and Sliding
+        title: Set 18 - Rolling and Sliding
         description: Rolling and Sliding
-        link: "/S27/assets/problem_sets/set17_rolling_and_sliding.pdf"
+        link: "/S27/assets/problem_sets/set18_rolling_and_sliding.pdf"
 
   - date: 2027-03-23
     items:

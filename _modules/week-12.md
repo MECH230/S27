@@ -8,9 +8,9 @@ contents:
           - Moments of Inertia
           - Parallel axis theorem
       - type: problem_set
-        title: Set 18 - Moments of Inertia
+        title: Set 19 - Moments of Inertia
         description: Moments of Inertia
-        link: "/S27/assets/problem_sets/set18_angular_momentum_of_RB.pdf"
+        link: "/S27/assets/problem_sets/set19_angular_momentum_of_RB.pdf"
       - type: reading
         title: Moments of inertia of common shapes
         link: "https://drive.google.com/file/d/1DxU3drUxiPzQgW9u-QsdPsVf8NP3gh6U/view?usp=sharing"
@@ -21,9 +21,9 @@ contents:
         topics:
         - Rigid Bodies in Translation
       - type: problem_set
-        title: Set 19 - RB Translation
+        title: Set 20 - RB Translation
         description: RB Translation
-        link: "/S27/assets/problem_sets/set19_RB_translation.pdf"
+        link: "/S27/assets/problem_sets/set20_RB_translation.pdf"
 
   - date: 2027-04-01
     items:

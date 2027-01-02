@@ -7,9 +7,9 @@ contents:
         topics:
           - System of particles
       - type: problem_set
-        title: Set 14 - System of particles
+        title: Set 15 - System of particles
         description: System of particles
-        link: "/S27/assets/problem_sets/set14_systems_of_particles.pdf"
+        link: "/S27/assets/problem_sets/set15_systems_of_particles.pdf"
 
   - date: 2027-03-09
     items:

@@ -7,9 +7,9 @@ contents:
         topics:
         - Lagrangian Mechanics
       - type: problem_set
-        title: Set 24 - Lagrangian Mechanics
+        title: Set 25 - Lagrangian Mechanics
         description: Lagrangian Mechanics
-        link: "/S27/assets/problem_sets/set24_lagrangian_mechanics.pdf"
+        link: "/S27/assets/problem_sets/set25_lagrangian_mechanics.pdf"
 
   - date: 2027-04-22
     items:

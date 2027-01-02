@@ -7,9 +7,9 @@ contents:
         topics:
           - The Serret-Frenet Basis
       - type: problem_set
-        title: Set 07 - Serret Frenet Basis
+        title: Set 08 - Serret Frenet Basis
         description: The Serret-Frenet Triad (Kinematics and kinetics)
-        link: "/S27/assets/problem_sets/set07_serret_frenet.pdf"
+        link: "/S27/assets/problem_sets/set08_serret_frenet.pdf"
 
   - date: 2027-02-04
     items:
@@ -24,8 +24,8 @@ contents:
         topics:
           - tbd
       - type: problem_set
-        title: Set 08 - Relative motion & Corotational Bases
+        title: Set 09 - Relative motion & Corotational Bases
         description: Relative motion between translating rigid bodies
-        link: "/S27/assets/problem_sets/set08_relative_motion_corotational_basis.pdf"
+        link: "/S27/assets/problem_sets/set09_relative_motion_corotational_basis.pdf"
 
 ---

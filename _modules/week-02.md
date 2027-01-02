@@ -8,9 +8,9 @@ contents:
           - Particle kinematics
           - Rectilinear Motion
       - type: problem_set
-        title: Set 03 - Rectlinear Motion
+        title: Set 04 - Rectlinear Motion
         description: Rectilinear Motion
-        link: "/S27/assets/problem_sets/set03_rectilinear_motion.pdf"
+        link: "/S27/assets/problem_sets/set04_rectilinear_motion.pdf"
 
   - date: 2027-01-21
     items:
@@ -19,14 +19,14 @@ contents:
           - BoLM
           - Introducing Degrees of Freedom and Equations of Motion
       - type: problem_set
-        title: Set 04 - BoLM
+        title: Set 05 - BoLM
         description: Vector Calculus
-        link: "/S27/assets/problem_sets/set04_BoLM.pdf"
+        link: "/S27/assets/problem_sets/set05_BoLM.pdf"
 
   - date: 2027-01-21
     items:
       - type: exercise
         topics:
-          - Set04 Problems
+          - Set05 Problems
 
 ---

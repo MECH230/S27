@@ -7,9 +7,9 @@ contents:
         topics:
         - Fixed point rotation
       - type: problem_set
-        title: Set 20 - Fixed Point Rotation
+        title: Set 21 - Fixed Point Rotation
         description: Fixed Point Rotation
-        link: "/S27/assets/problem_sets/set20_fixed_point_rotation.pdf"
+        link: "/S27/assets/problem_sets/set21_fixed_point_rotation.pdf"
 
   - date: 2027-04-08
     items:
@@ -17,9 +17,9 @@ contents:
         topics:
         - General Plane Motion
       - type: problem_set
-        title: Set 21 - General Plane Motion
+        title: Set 22 - General Plane Motion
         description: General Plane Motion
-        link: "/S27/assets/problem_sets/set21_general_plane_motion.pdf"
+        link: "/S27/assets/problem_sets/set22_general_plane_motion.pdf"
 
   - date: 2027-04-08
     items:

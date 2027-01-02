@@ -7,9 +7,9 @@ contents:
         topics:
           - Kinematics of Rigid Bodies
       - type: problem_set
-        title: Set 15 - Kinematics of Rigid Bodies
+        title: Set 16 - Kinematics of Rigid Bodies
         description: Kinematics of Rigid Bodies
-        link: "/S27/assets/problem_sets/set15_rigid_body_kinematics.pdf"
+        link: "/S27/assets/problem_sets/set16_rigid_body_kinematics.pdf"
 
   - date: 2027-03-18
     items:
@@ -17,9 +17,9 @@ contents:
         topics:
           - Instantaneous Center of Rotation
       - type: problem_set
-        title: Set 16 - IC and Motion wrt RB
+        title: Set 17 - IC and Motion wrt RB
         description: IC and Motion wrt RB
-        link: "/S27/assets/problem_sets/set16_IC_and_noninertial_frame.pdf"
+        link: "/S27/assets/problem_sets/set17_IC_and_noninertial_frame.pdf"
 
   - date: 2027-03-18
     items:
