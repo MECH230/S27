@@ -8,13 +8,13 @@ contents:
           - Overview of syllabus and website
           - Review of vector calculus & free body diagrams
       - type: problem_set
-        title: Set 01 - Free Body Diagrams
-        description: Free Body Diagrams
-        link: "/S27/assets/problem_sets/set01_FBDs.pdf"
-      - type: problem_set
-        title: Set 02 - Vector Calculus
+        title: Set 01 - Vector Calculus
         description: Vector Calculus
-        link: "/S27/assets/problem_sets/set02_vectors.pdf"
+        link: "/S27/assets/problem_sets/set01_vectors.pdf"
+      - type: problem_set
+        title: Set 02 - Free Body Diagrams
+        description: Free Body Diagrams
+        link: "/S27/assets/problem_sets/set02_FBDs.pdf"
       - type: problem_set
         title: Set 03 - Units
         description: Units
@@ -24,6 +24,6 @@ contents:
     items:
       - type: exercise
         topics:
-          - Problems from Set 02 - Vector Calculus
+          - Problems from Set 01 - Vector Calculus
 
 ---
