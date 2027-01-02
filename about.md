@@ -98,12 +98,12 @@ Learning activities: lectures, exercise sessions, demonstrations, recommended pr
 | Item | Percentage |
 | ---- | ---------- |
 | Midterm I | 20% |
-| Midterm II | 25% |
+| Midterm II | 20% |
 | Final | 40% |
-| In-class Quizzes, Attendance and Project | 15% |
+| Quizzes, Homework, Attendance and Project | 20% |
 | **Total** | **100%** |
 
-Homework is not graded separately. Each exam includes at least one question based directly on the homework.
+Each exam includes at least one question based directly on the homework.
 
 The 3 lowest quiz grades are dropped. This is meant to cover necessary absences during the semester, so please use it only as a last resort.
 
@@ -118,7 +118,7 @@ My goal is for you to get plenty of practice in class. To encourage this, most l
 
 ## Homework
 
-Every 1-2 weeks you will have one homework assignment that involves some coding. Homework is done in groups of two or three. These assignments are designed to help you deeply understand and apply the concepts we cover in class. Homework is not graded separately, but each exam includes at least one question based directly on it. The homework and its deadlines are posted and submitted on [Gradescope](https://www.gradescope.com/courses/1350939).
+Every 1-2 weeks you will have one homework assignment that involves some coding. Homework is done in groups of two or three. These assignments are designed to help you deeply understand and apply the concepts we cover in class. Homework counts toward your grade, and each exam includes at least one question based directly on it. The homework and its deadlines are posted and submitted on [Gradescope](https://www.gradescope.com/courses/1350939).
 
 If you have an emergency or other extenuating circumstances and need to submit an assignment late, email the instructor **before** it is due.
 
